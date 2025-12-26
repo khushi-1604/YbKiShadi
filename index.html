@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yagnesh & Bhavini – 25 Years of Togetherness</title>
+
+  <!-- Premium Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Animate On Scroll -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <style>
+    :root{
+      --rose:#b84a62;
+      --rose-soft:#fff0f4;
+      --gold:#d4af37;
+      --text:#4b2432;
+      --glass:rgba(255,255,255,0.78);
+    }
+
+    *{box-sizing:border-box}
+
+    body{
+      margin:0;
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(180deg,#fff7fa,#ffe9f1);
+      color:var(--text);
+      overflow-x:hidden;
+    }
+
+    section{padding:80px 16px}
+    .container{max-width:1200px;margin:auto}
+
+    h1,h2,h3{
+      font-family:'Great Vibes',cursive;
+      color:var(--rose);
+      text-align:center;
+      letter-spacing:1px;
+    }
+
+    h1{font-size:56px}
+    h2{font-size:42px;margin-bottom:18px}
+    h3{font-size:28px}
+
+    p{
+      text-align:center;
+      max-width:820px;
+      margin:0 auto 26px;
+      font-size:16px;
+      line-height:1.7;
+      color:#6b3648;
+    }
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background-size:cover;
+      background-position:center;
+      position:relative;
+    }
+
+    .hero::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  }
+
+    .hero-card{
+      position:relative;
+      background:var(--glass);
+      backdrop-filter:blur(14px);
+      padding:64px 54px;
+      border-radius:36px;
+      box-shadow:0 40px 100px rgba(0,0,0,.12);
+      text-align:center;
+    }
+
+    .hero-card span{
+      display:block;
+      font-size:18px;
+      color:#9a6573;
+      margin:14px 0;
+      font-family:'Playfair Display',serif;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:18px;
+      padding:14px 30px;
+      border-radius:50px;
+      background:linear-gradient(135deg,var(--rose),var(--gold));
+      color:#fff;
+      text-decoration:none;
+      font-weight:600;
+      box-shadow:0 18px 40px rgba(184,74,98,.35);
+      transition:.4s ease;
+    }
+
+    .btn:hover{transform:translateY(-4px) scale(1.03)}
+
+    .events{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:34px;
+      margin-top:40px;
+    }
+
+    .event{
+      background-size:cover;
+      background-position:center;
+      border-radius:30px;
+      padding:120px 26px 36px;
+      text-align:center;
+      box-shadow:0 30px 70px rgba(0,0,0,.18);
+      position:relative;
+      overflow:hidden;
+      transition:.6s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .event::before{
+      content:'';
+      position:absolute;
+      inset:0;
+      background:linear-gradient(180deg,rgba(255,255,255,.75),rgba(255,240,246,.95));
+    }
+
+    .event > *{position:relative}
+    .event:hover{transform:translateY(-10px) scale(1.02)}
+
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+      gap:24px;
+      margin-top:40px;
+    }
+
+    .gallery a{
+      height:180px;
+      border-radius:28px;
+      background:linear-gradient(135deg,#ffd6e3,#ffb6c9);
+      display:flex;align-items:center;justify-content:center;
+      font-weight:600;color:#4b2432;text-decoration:none;
+      box-shadow:0 18px 45px rgba(184,74,98,.3);
+      transition:.4s ease;
+    }
+
+    .gallery a:hover{transform:translateY(-8px) scale(1.04)}
+
+    #loveModal{
+      position:fixed;inset:0;background:rgba(0,0,0,.75);
+      display:none;z-index:999;overflow:auto;
+    }
+
+    #loveModal .modal-content{
+      max-width:1100px;margin:60px auto;background:#fff;
+      border-radius:28px;padding:30px;
+    }
+
+    .love-card{
+      background:#fff0f4;border-radius:20px;padding:14px;
+      text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.15);
+      cursor:pointer;
+    }
+
+    .love-card img{width:100%;border-radius:14px;margin-bottom:10px}
+
+    footer{text-align:center;padding:60px 20px;color:#9a6573}
+
+    @media(max-width:768px){
+      h1{font-size:42px}
+      h2{font-size:34px}
+    }
+  </style>
+</head>
+<body>
+
+<<section class="hero" style="background:url('yo.jpeg') no-repeat center center/cover;">
+  <div class="hero-card" data-aos="zoom-in" data-aos-duration="1800">
+    <h1 data-aos="fade-down" data-aos-delay="300">Yagnesh & Bhavini</h1>
+    <span data-aos="fade-up" data-aos-delay="600">25 Years of Togetherness</span>
+    <p data-aos="fade-up" data-aos-delay="900"><b>20–21 December 2025</b><br>
+    Lion Valley Resort – Sasan Gir<br>
+    Sacred Visit – Madhavpur Ghed</p>
+    <a href="#events" class="btn" data-aos="fade-up" data-aos-delay="1200">Explore the Royal Itinerary</a>
+  </div>
+</section>
+
+<section id="events">
+  <div class="container">
+    <h2 data-aos="fade-up">The Royal 2‑Day Celebration</h2>
+    <p data-aos="fade-up" data-aos-delay="200"><b>Day 1:</b> Randal Mata • Kankotri Lekhan • Bachelor Party • Arrival • Ganesh Pooja • Lunch • Ladies Carnival • Haldi • Pool Party • Bollywood Party • Surprise Party • Dinner</p>
+    <p data-aos="fade-up" data-aos-delay="300"><b>Day 2:</b> Morning Cricket • Lagan • Dream Wedding at Madhavpur Ghed</p>
+    <div class="events">
+
+<!-- DAY 1 EVENTS -->
+<a class="event" href="https://drive.google.com/drive/folders/162e4v6V2qcLGRjtROmF11Z4u9D5AQ15k?usp=sharing" target="_blank" data-aos="fade-up" style="background-image:url('https://images.unsplash.com/photo-1583939411023-14783179e581?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Randal Mata</h3>
+  <p>📍 Fortune Serenity<br>🎨 Spiritual Theme<br>⏰ 7/12/25 (10:00 AM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1ub94bN5mBM3MyYumRL03OiTyG31_MrNG?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="50" style="background-image:url('https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Kankotri Lekhan</h3>
+  <p>📍 Fortune Serenity<br>🎨 Traditional Royal Theme<br>⏰ 17/12/25 (4:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1KpekXxUhayeTD20WK4yIPfYbOB7Z2uYR?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="50" style="background-image:url('https://images.unsplash.com/photo-1604578762246-41134e37f9cc?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Mehndi</h3>
+  <p>📍 Fortune Serenity<br>🎨 Green Theme<br>⏰ 18/12/25 (4:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1v7pc02ZHEdHb3Y35D_Su1Qd6Vz6dJpYR?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="100" style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Bachelor Party</h3>
+  <p>📍 Fortune Serenity<br>🎨 Western Theme<br>⏰ 19/12/25 (7:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1_0CF7QMs7e454YWXDv3T-trx1hWnm-9I?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Arrival & Breakfast</h3>
+  <p>📍 Ambika Park<br>🎨 Red color Theme<br>⏰ 20/12/25 (5:00 AM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1iuJn3HCAo-uZCWNnHeJwZw6uJdZL0YLD?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Ganesh Pooja & Swag wali Barat</h3>
+  <p>📍 Lion Valley Resort , Sasan Gir<br>🎨 Red color Theme<br>⏰ 20/12/25 (10:00 AM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/16Ik7yWR0iPYdFeKzreJIDEUaGx_OlUzt?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Lunch</h3>
+  <p>📍 Restaurant<br>🎨 Red color Theme<br>⏰ 20/12/25 (2:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/10ZPkZPmPCRQf_CSYWy4ioMj4ePGzr8pK?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Ladies Carnival</h3>
+  <p>📍 Pool Side<br>🎨 Pink & Blue Theme<br>⏰ 20/12/25 (2:30 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1ye3mOFd0xV7W_3J3a34fHZ7wtAg9LkVH?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Haldi Ceremony</h3>
+  <p>📍 Pool Side<br>🎨 Pink & Blue Theme<br>⏰ 20/12/25 (4:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/18AiyyytX5UvdGZJZgvoYYB0IIuJzzbUc?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="200" style="background-image:url('https://images.unsplash.com/photo-1504718855392-c0f33b372e72?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Pool Party</h3>
+  <p>📍 Resort Pool<br>🎨 Tropical Chic Theme<br>⏰ 20/12/25 (:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1kA0MGdXjNPHfjOVbJlIrMkqoTrXQ3V74?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="250" style="background-image:url('https://images.unsplash.com/photo-1543702404-38c2035462d1?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Bollywood Party</h3>
+  <p>📍 Grand Ballroom<br>🎨 Bollywood Glam Theme<br>⏰ 20/12/25 (6:30 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1DqCnJNTbL1C_LcEbhQ2pmVT0iNh1F4h0?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="250" style="background-image:url('https://images.unsplash.com/photo-1543702404-38c2035462d1?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Surprise Party</h3>
+  <p>📍 Grand Ballroom<br>🎨 Bollywood Glam Theme<br>⏰ 20/12/25 (7:30 PM)</p>
+</a>
+
+<!-- DAY 2 EVENTS -->
+<a class="event" href="https://drive.google.com/drive/folders/1bUuEqX4R4uO0a-lLM1PdjyL5XsoiDAEx?usp=sharing" target="_blank" data-aos="fade-up" style="background-image:url('https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Morning Cricket</h3>
+  <p>📍 Resort Grounds<br>🎨 Sports Casual<br>⏰ 21/12/25 (7:00 AM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1DjZAiT14fIYLruQDHxdzDMexQsQd85Vs?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="100" style="background-image:url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Lagan Ceremony</h3>
+  <p>📍 Resort Lawn<br>🎨 Suit & Sari <br>⏰ 21/12/25 (9:00 AM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/1AENFbQkwMZwmaToCLSJLwGSpsEP8phy3?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Dream Wedding</h3>
+  <p>📍 Madhavpur Ghed<br>🎨 Bride - Groom Theme<br>⏰ 21/12/25 (3:00 PM)</p>
+</a>
+
+<a class="event" href="https://drive.google.com/drive/folders/12j3Pn0fvgrysay-Rn576yAyAq2m7L2eM?usp=sharing" target="_blank" data-aos="fade-up" data-aos-delay="150" style="background-image:url('https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=1200&q=80'); text-decoration: none;">
+  <h3>Krishna - Rukmani Vivah</h3>
+  <p>📍 Madhavpur Ghed<br>🎨 Royal Traditional Theme<br>⏰ 21/12/25 (7:00 PM)</p>
+</a>
+
+</div>
+</div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Treasured Memories</h2>
+    <div class="gallery">
+      <a href="https://drive.google.com/drive/folders/1HjAA2DLfa68tpuDF1UP4yvL35Ga316YN?usp=sharing" target="_blank">🏆 Bollywood Awards</a>
+      <a href="https://drive.google.com/drive/folders/10lOLvnQBQ3crRwXinAmQaMZZGDe_PflC?usp=sharing" target="_blank">Love Story Video</a>
+      <a href="https://drive.google.com/drive/folders/1c0lyQRVL_Wb5tdrqj1AYwv2FvwMcovdA?usp=sharing" target="_blank">Audio Book</a>
+
+      <a href="#" id="openLove">💌 Love Messages</a>
+      <a href="AWARDS.pdf" target="_blank">🏆 Bollywood Awards PDF</a>
+      <a href="buslist.jpeg" target="_blank">🚌 Bus List</a>
+      <a href="carlist.jpeg" target="_blank">🚗 Car List</a>
+    </div>
+  </div>
+</section>
+
+<div id="loveModal">
+  <div class="modal-content">
+    <h2>Love Messages</h2>
+    
+      <a class="btn" href="#" id="closeLove" style="width: 80%;display: block; margin: 0 auto; text-align: center;">GO BACK</a>
+    <div class="gallery" id="loveGrid"></div>
+    <div style="text-align:center;margin-top:20px">
+      <a class="btn" href="#" id="closeLove">Close</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>Yagnesh & Bhavini • 25 Years • A Lifetime of Love ❤️</p>
+</footer>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({duration:1400,once:true});
+
+  const loveModal = document.getElementById('loveModal');
+  const loveGrid = document.getElementById('loveGrid');
+  const openBtn = document.getElementById('openLove');
+  const closeBtn = document.getElementById('closeLove');
+
+  // List of your actual image filenames (in order)
+  const loveImageFiles = [
+    "20251224_191006.jpg",
+    "20251224_191102.jpg",
+    "20251224_191119.jpg",
+    "20251224_191129.jpg",
+    "20251224_191151.jpg",
+    "20251224_191202.jpg",
+    "20251224_191214.jpg",
+    "20251224_191221.jpg",
+    "20251224_191230.jpg",
+    "20251224_191240.jpg",
+    "20251224_191249.jpg",
+    "20251224_191257.jpg",
+    "20251224_191310.jpg",
+    "20251224_191317.jpg",
+    "20251224_191326.jpg",
+    "20251224_191334.jpg",
+    "20251224_191341.jpg",
+    "20251224_191349.jpg",
+    "20251224_191357.jpg",
+    "20251224_191406.jpg",
+    "20251224_191414.jpg",
+    "20251224_191422.jpg",
+    "20251224_191452.jpg",
+    "20251224_191500.jpg",
+    "20251224_191508.jpg",
+    "20251224_191515.jpg",
+    "20251224_191524.jpg",
+    "20251224_191534.jpg",
+    "20251224_191541.jpg",
+    "20251224_191553.jpg",
+    "20251224_191559.jpg",
+    "20251224_191609.jpg",
+    "20251224_191615.jpg",
+    "20251224_191624.jpg",
+    "20251224_191659.jpg",
+    "20251224_191708.jpg",
+    "20251224_191719.jpg",
+    "20251224_191726.jpg",
+    "20251224_191733.jpg",
+    "20251224_191739.jpg",
+    "20251224_191746.jpg",
+    "20251224_191753.jpg",
+    "20251224_191801.jpg",
+    "20251224_191808.jpg",
+    "20251224_191814.jpg",
+    "20251224_191823.jpg",
+    "20251224_191829.jpg",
+    "20251224_191837.jpg",
+    "20251224_191844.jpg",
+    "20251224_191851.jpg"
+  ];
+
+  // Array of your custom messages (edit these 50 messages as needed)
+  const loveMessages = [
+    "Rudra",
+    "Hitesh shukla",
+    "Dhaval Upadhyay",
+    "Bhoomi joshi",
+    "Haresh shukla",
+    "Prashant bhatt",
+    "Hina bhat",
+    "Vishal shukla",
+    "Anjali",
+    "Yogita shukla",
+    "Krishna vyas",
+    "Janhvi shukla",
+    "Jignasa bhatt",
+    "Amruta",
+    "Rajubhai joshi",
+    "Yogesh bhai",
+    "Ankur bhatt",
+    "Khushi",
+    "Valmik joshi",
+    "Bindu Masi",
+    "Dhairya bhatt",
+    "Shaily",
+    "Mukesh bhai Upadhyay",
+    "Chetan bhai shukla",
+    "Sonal shukla",
+    "Anand bhatt",
+    "Shailesh Kumar vyas",
+    "B k Shukla",
+    "Sandeep shukla",
+    "Dhaval joshi",
+    "Diya",
+    "Dhruv shukla",
+    "Jigna kalpesh shukla",
+    "Stuti pandya",
+    "Kushagara and Trisha",
+    "Kaushal bhatt",
+    "Divya pandya",
+    "Smita shukla",
+    "Dharmistha joshi",
+    "Daxa bhatt",
+    "Chandani Upadhyay",
+    "Jigna V Joshi",
+    "Kalpna bhabhi",
+    "Nita shukla",
+    "Daxesh acharya",
+    "SBS",
+    "Raj and krish",
+    "Vipul Upadhyay",
+    "Kalpesh shukla",
+    "Sidhant"
+  ];
+
+  openBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    if(loveGrid.children.length === 0){
+      for(let i=0;i<loveImageFiles.length;i++){
+        const card=document.createElement('div');
+        card.className='love-card';
+        card.innerHTML=`<img src="love messages/${loveImageFiles[i]}" alt="Love Image ${i+1}"><p>${loveMessages[i]||''}</p>`;
+        card.addEventListener('click',function(){
+          showLightbox(`love messages/${loveImageFiles[i]}`, loveMessages[i]||'');
+        });
+        loveGrid.appendChild(card);
+      }
+    }
+    loveModal.style.display='block';
+  });
+
+  // Lightbox modal for zoom/preview
+  function showLightbox(imgSrc, message) {
+    let lightbox = document.getElementById('imgLightbox');
+    if (!lightbox) {
+      lightbox = document.createElement('div');
+      lightbox.id = 'imgLightbox';
+      lightbox.style.position = 'fixed';
+      lightbox.style.inset = '0';
+      lightbox.style.background = 'rgba(0,0,0,0.85)';
+      lightbox.style.display = 'flex';
+      lightbox.style.alignItems = 'center';
+      lightbox.style.justifyContent = 'center';
+      lightbox.style.zIndex = '2000';
+      lightbox.innerHTML = `
+        <div style="background:#fff;padding:24px 24px 12px 24px;border-radius:18px;max-width:90vw;max-height:90vh;text-align:center;position:relative;">
+          <img id="lightboxImg" src="" alt="Preview" style="max-width:80vw;max-height:60vh;border-radius:12px;box-shadow:0 8px 32px rgba(0,0,0,0.25);"><br>
+          <div id="lightboxMsg" style="margin:18px 0 0 0;font-size:18px;color:#b84a62;"></div>
+          <button id="closeLightbox" style="position:absolute;top:8px;right:12px;font-size:22px;background:none;border:none;color:#b84a62;cursor:pointer;">&times;</button>
+        </div>
+      `;
+      document.body.appendChild(lightbox);
+      document.getElementById('closeLightbox').onclick = function(){
+        lightbox.style.display = 'none';
+      };
+      lightbox.onclick = function(e){
+        if(e.target === lightbox) lightbox.style.display = 'none';
+      };
+    }
+    document.getElementById('lightboxImg').src = imgSrc;
+    document.getElementById('lightboxMsg').textContent = message;
+    lightbox.style.display = 'flex';
+  }
+
+  closeBtn.addEventListener('click', function(e){
+    e.preventDefault();
+    loveModal.style.display='none';
+  });
+</script>
+</body>
+</html>
